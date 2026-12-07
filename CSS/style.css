@@ -1,0 +1,208 @@
+/* CONFIGURAÇÕES GERAIS */
+
+body {
+    font-family: Arial, Helvetica , sans-serif ;
+     margin: 0; 
+     padding: 0; 
+     color: black;
+     background-color: white;
+}
+
+h1,h2,h3 {
+    color: #1a4db3;
+    text-align: center;
+}
+
+p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #1a4db3;
+    color: white;
+    padding: 10px 20px;
+}
+
+.menu{
+   display: flex;
+   gap: 15px; /*Espaço entre os links*/
+}
+
+
+footer{
+    color: white;
+    background-color: #1a4db3;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+    
+}
+
+footer a{
+    color:#ff6a00;
+    text-decoration: none;
+}
+
+/* CHAMAR E CONFIGURAR CLASS CRIADAS NO HTML */
+.logo{
+     text-decoration: none; /* tire o sublinado de link */
+     color: white;
+     font-size: 24px;
+     font-weight: bold;
+}
+
+.logo span{
+    color: #ff6a00
+}
+
+nav{
+    text-align: center;
+    margin-top: 10px;
+}
+
+nav a {
+    color:white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    
+}
+
+nav a:hover{
+    color:#ff6a00
+}
+  
+.ativo {
+    color:darkorange;
+    text-decoration: underline; /* Sublinha para reforçar o destaque*/
+}
+
+/* SESSÃO PRINCIPAL DA PÁGINA INICIO */
+.hero {
+    background-color: white;
+    text-align: center;
+    padding: 60px 20px;
+    
+}
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20;
+
+}
+
+.btn-primario{
+    background-color: #ff6a00;
+    color : #f5f5f5;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.btn-primario{
+    background-color: #f5f5f5;
+    color: #1a4db3;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius:8px ;
+    border: 2px solid #1a4db3;
+}
+
+.btn-primario:hover, .btn-secundario:hover{
+  opacity: 0.8 ; /* TRANSPARENCIA DO BOTAO */
+}
+
+.destaques {
+    padding: 30px 20px;
+    background-color: white ;
+    margin: 12px 0;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.card{
+    padding: 30px 20px;
+    background-color: white ;
+    margin: 12px 0;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+/* PAGINA CURSOS */
+.curso {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    transition: 0.2s; /* Hover suave */
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+}
+
+.curso:hover {
+  transform: translateY(-3px); /* Sobe um pouco */
+  box-shadow: 0 6px 14px rgba(0,0,0,0,12);/* Projeção de sombra */
+}
+
+.curso img{
+    width: 100% ; /* Ocupa a largura do card */
+    height: 140px; /* Altura padrão para todas imagens */
+    object-fit: contain; /* Mostra a imagem INTEIRA */
+    background-color: #f5f5f5; /* Cor do fundo */
+    border-radius: 6px; /* Bordas arredodas */
+    margin-top: 10px; /*Margem em cima da imagem */
+}
+
+/* PAGINA CONTATO */
+input,textarea {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 16px;
+   border: 1px solid #cccccc;
+   border-radius: 8px;
+   max-width: 100%;
+   box-sizing: border-box;
+}
+
+input:focus, textarea:focus{
+    outline: 2px solid #1a4db3;
+}
+
+button{
+    background-color: #ff6a00;
+    color: #f5f5f5;
+    border-radius: 8px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.contatoForm{
+    max-width: 500px; /* Pode ocupar até 500px do container */
+    margin:0 auto; /* Sem margin - auto ajustável */
+    display: flex; /* ativa o flexboxno conteiner do form*/
+    flex-direction:column; /*alinha os elementos em coluna*/
+    gap: 10px; /* Espaço de 10px entre os elementos do form */
+}
+/*PAGINAS DE LOGIN E CADASTRO*/
+.cadastro,.login{
+    padding: 40px 20px;
+}
+
+.loginForm,.cadastroForm{
+    max-width: 500px;
+    margin:0 auto;
+    background-color:#ffffff;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.234);
+    gap: 10px;
+}

@@ -1,0 +1,28 @@
+{
+  {
+      "id" :1,
+      "titulo" :"Desenvolvimento WEB" ,
+      "descricao" : "Aprenda HTML, CSS , JSS e praticas modernas Desenvolvimento" ,
+      "cargahoraria" : 40 ,
+      "img":"../IMAGES/desenvolvimentoweb.jpg"
+  }
+
+  {
+      "id" :2,
+      "titulo" :"Informatica Basica" ,
+      "descricao" : "Domine o uso do computador e aplicativos" ,
+      "cargahoraria" : 30 ,
+      "img":"../IMAGES/Informatica.png" 
+  }
+
+  {
+      "id" :3,
+      "titulo" :"Desenvolvimento WEB" ,
+      "descricao" : "Aprenda a desenvolver jogos digitais desde o design até a programação." ,
+      "cargahoraria" : 60 ,
+      "img":"../IMAGES/Jogos digitais.jpg"
+  }
+
+
+
+}
